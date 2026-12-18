@@ -20,8 +20,8 @@ descriptor for each pin and is not as usable as this diagram:
 [learn.lonelybinary.com/3d/esp32-s3](https://learn.lonelybinary.com/3d/esp32-s3).
 Its pin table, at
 [learn.lonelybinary.com/pinouts/esp32-s3](https://learn.lonelybinary.com/pinouts/esp32-s3),
-agrees with the hole count and with the PSRAM, RGB LED, GPIO45 and GPIO3
-corrections below. It does not give ADC channel numbers or the UART0
+agrees with the hole count and with the PSRAM, red-green-blue (RGB)
+light-emitting diode (LED), GPIO45 and GPIO3 corrections below. It does not give ADC channel numbers or the UART0
 flow-control pins, so those corrections rest on Espressif's datasheet alone.
 
 This is an independent project, not affiliated with or endorsed by the board's
@@ -64,7 +64,7 @@ and the *ESP32-S3-WROOM-1/1U Datasheet* for the module's pin use.
 | GPIO3 | `JTAG_SEL` added | GPIO3 is a strapping pin: it selects the Joint Test Action Group (JTAG) signal source at reset. |
 | GPIO45 | `VDD_SPI`, not `VSPI` | GPIO45 is the strapping pin that selects the VDD_SPI flash supply voltage. |
 | GPIO35, GPIO36, GPIO37 | `PSRAM` added | On modules with octal PSRAM (the R8 in N16R8) these pins are wired to the PSRAM inside the module and cannot be used. The serial peripheral interface (SPI) functions are shown for reference only. |
-| GPIO38 | `RGB_LED` removed | The red-green-blue (RGB) light-emitting diode (LED) is not on GPIO38. |
+| GPIO38 | `RGB_LED` removed | The RGB LED is not on GPIO38. |
 | GPIO48 | `RGB_LED` added | The board's silkscreen reads `RGB@IO48`. |
 
 ## Notes for use
