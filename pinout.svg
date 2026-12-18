@@ -1,0 +1,489 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1095" viewBox="0 0 1640 1095" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+<rect width="1640" height="1095" fill="#FFFFFF"/>
+<text x="820.0" y="40" text-anchor="middle" font-size="24">ESP32-S3-WROOM-1U Dev Board (lonely binary Gold Edition) — Pinout</text>
+<rect x="640" y="60" width="360" height="950" rx="14" fill="#2F5D6B"/>
+<path d="M710,72 L858,72 L858,144 L930,144 L930,322 L710,322 Z" fill="#B0B7BC" stroke="#E0E0E0" stroke-width="2" stroke-linejoin="round"/>
+<rect x="877.0" y="87.0" width="34" height="34" rx="3" fill="#D4A017" stroke="#8A6D00" stroke-width="1.5"/>
+<circle cx="894.0" cy="104.0" r="12" fill="#E8C35A" stroke="#8A6D00" stroke-width="1.5"/>
+<circle cx="894.0" cy="104.0" r="4" fill="#8A6D00"/>
+<text x="820.0" y="190" text-anchor="middle" font-size="18" fill="#000">ESP32-S3-WROOM-1U</text>
+<text x="820.0" y="215" text-anchor="middle" font-size="13" fill="#000">N16R8 · U.FL antenna</text>
+<rect x="840.0" y="530" width="50" height="50" rx="4" fill="#F2F2F2" stroke="#9E9E9E" stroke-width="1.5"/>
+<path d="M881.0,530 L890.0,530 L890.0,539 Z" fill="#9E9E9E"/>
+<circle cx="865.0" cy="555.0" r="17" fill="#E3E3E3" stroke="#BDBDBD" stroke-width="1.5"/>
+<rect x="861.0" y="552.0" width="8" height="6" fill="#C62828" opacity="0.8"/>
+<text x="896.0" y="584" font-size="14" fill="#FFFFFF">+</text>
+<text x="865.0" y="610" text-anchor="middle" font-size="16" fill="#FFFFFF">RGB</text>
+<text x="938" y="555.0" transform="rotate(-90 938 555.0)" text-anchor="middle" font-size="16" fill="#FFFFFF">RGB@IO48</text>
+<text x="750" y="825" text-anchor="middle" font-size="15" fill="#FFFFFF">BOOT</text>
+<rect x="716" y="835" width="68" height="40" rx="3" fill="#D6D6D6" stroke="#8E8E8E" stroke-width="1.5"/>
+<circle cx="750" cy="855" r="12" fill="#2B2B2B"/>
+<text x="890" y="825" text-anchor="middle" font-size="15" fill="#FFFFFF">RESET</text>
+<rect x="856" y="835" width="68" height="40" rx="3" fill="#D6D6D6" stroke="#8E8E8E" stroke-width="1.5"/>
+<circle cx="890" cy="855" r="12" fill="#2B2B2B"/>
+<text x="750" y="945" text-anchor="middle" font-size="15" fill="#FFFFFF">UART</text>
+<rect x="705" y="955" width="90" height="62" rx="8" fill="#C9C9C9" stroke="#7A7A7A" stroke-width="1.5"/>
+<rect x="720" y="993" width="60" height="16" rx="8" fill="#555"/>
+<text x="890" y="945" text-anchor="middle" font-size="15" fill="#FFFFFF">USB</text>
+<rect x="845" y="955" width="90" height="62" rx="8" fill="#C9C9C9" stroke="#7A7A7A" stroke-width="1.5"/>
+<rect x="860" y="993" width="60" height="16" rx="8" fill="#555"/>
+<circle cx="656" cy="103.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="126.0" font-size="11" fill="#FFFFFF" text-anchor="middle">3V</text>
+<line x1="620" y1="103.0" x2="656" y2="103.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="90" width="104" height="26" rx="5" fill="#C62828"/>
+<text x="568.0" y="108.5" fill="#FFFFFF" text-anchor="middle">3V3</text>
+<circle cx="656" cy="143.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="166.0" font-size="11" fill="#FFFFFF" text-anchor="middle">3V</text>
+<line x1="620" y1="143.0" x2="656" y2="143.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="130" width="104" height="26" rx="5" fill="#C62828"/>
+<text x="568.0" y="148.5" fill="#FFFFFF" text-anchor="middle">3V3</text>
+<circle cx="656" cy="183.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="206.0" font-size="11" fill="#FFFFFF" text-anchor="middle">RST</text>
+<line x1="620" y1="183.0" x2="656" y2="183.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="170" width="104" height="26" rx="5" fill="#AD1457"/>
+<text x="568.0" y="188.5" fill="#FFFFFF" text-anchor="middle">RST</text>
+<circle cx="656" cy="223.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="246.0" font-size="11" fill="#FFFFFF" text-anchor="middle">4</text>
+<line x1="620" y1="223.0" x2="656" y2="223.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="210" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="228.5" fill="#000000" text-anchor="middle">GPIO4</text>
+<rect x="406" y="210" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="228.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="210" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="228.5" fill="#FFFFFF" text-anchor="middle">TOUCH4</text>
+<rect x="186" y="210" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="228.5" fill="#FFFFFF" text-anchor="middle">ADC1_3</text>
+<circle cx="656" cy="263.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="286.0" font-size="11" fill="#FFFFFF" text-anchor="middle">5</text>
+<line x1="620" y1="263.0" x2="656" y2="263.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="250" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="268.5" fill="#000000" text-anchor="middle">GPIO5</text>
+<rect x="406" y="250" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="268.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="250" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="268.5" fill="#FFFFFF" text-anchor="middle">TOUCH5</text>
+<rect x="186" y="250" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="268.5" fill="#FFFFFF" text-anchor="middle">ADC1_4</text>
+<circle cx="656" cy="303.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="326.0" font-size="11" fill="#FFFFFF" text-anchor="middle">6</text>
+<line x1="620" y1="303.0" x2="656" y2="303.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="290" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="308.5" fill="#000000" text-anchor="middle">GPIO6</text>
+<rect x="406" y="290" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="308.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="290" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="308.5" fill="#FFFFFF" text-anchor="middle">TOUCH6</text>
+<rect x="186" y="290" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="308.5" fill="#FFFFFF" text-anchor="middle">ADC1_5</text>
+<circle cx="656" cy="343.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="366.0" font-size="11" fill="#FFFFFF" text-anchor="middle">7</text>
+<line x1="620" y1="343.0" x2="656" y2="343.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="330" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="348.5" fill="#000000" text-anchor="middle">GPIO7</text>
+<rect x="406" y="330" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="348.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="330" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="348.5" fill="#FFFFFF" text-anchor="middle">TOUCH7</text>
+<rect x="186" y="330" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="348.5" fill="#FFFFFF" text-anchor="middle">ADC1_6</text>
+<circle cx="656" cy="383.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="406.0" font-size="11" fill="#FFFFFF" text-anchor="middle">15</text>
+<line x1="620" y1="383.0" x2="656" y2="383.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="370" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="388.5" fill="#000000" text-anchor="middle">GPIO15</text>
+<rect x="406" y="370" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="388.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="370" width="104" height="26" rx="5" fill="#263238"/>
+<text x="348.0" y="388.5" fill="#FFFFFF" text-anchor="middle">U0RTS</text>
+<rect x="186" y="370" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="388.5" fill="#FFFFFF" text-anchor="middle">ADC2_4</text>
+<circle cx="286" cy="374" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="423.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="446.0" font-size="11" fill="#FFFFFF" text-anchor="middle">16</text>
+<line x1="620" y1="423.0" x2="656" y2="423.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="410" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="428.5" fill="#000000" text-anchor="middle">GPIO16</text>
+<rect x="406" y="410" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="428.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="410" width="104" height="26" rx="5" fill="#263238"/>
+<text x="348.0" y="428.5" fill="#FFFFFF" text-anchor="middle">U0CTS</text>
+<circle cx="396" cy="414" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<rect x="186" y="410" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="428.5" fill="#FFFFFF" text-anchor="middle">ADC2_5</text>
+<circle cx="286" cy="414" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="463.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="486.0" font-size="11" fill="#FFFFFF" text-anchor="middle">17</text>
+<line x1="620" y1="463.0" x2="656" y2="463.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="450" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="468.5" fill="#000000" text-anchor="middle">GPIO17</text>
+<rect x="406" y="450" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="468.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="450" width="104" height="26" rx="5" fill="#263238"/>
+<text x="348.0" y="468.5" fill="#FFFFFF" text-anchor="middle">U1TXD</text>
+<rect x="186" y="450" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="468.5" fill="#FFFFFF" text-anchor="middle">ADC2_6</text>
+<circle cx="286" cy="454" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="503.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="526.0" font-size="11" fill="#FFFFFF" text-anchor="middle">18</text>
+<line x1="620" y1="503.0" x2="656" y2="503.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="490" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="508.5" fill="#000000" text-anchor="middle">GPIO18</text>
+<rect x="406" y="490" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="508.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="490" width="104" height="26" rx="5" fill="#263238"/>
+<text x="348.0" y="508.5" fill="#FFFFFF" text-anchor="middle">U1RXD</text>
+<rect x="186" y="490" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="508.5" fill="#FFFFFF" text-anchor="middle">ADC2_7</text>
+<circle cx="286" cy="494" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="543.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="566.0" font-size="11" fill="#FFFFFF" text-anchor="middle">8</text>
+<line x1="620" y1="543.0" x2="656" y2="543.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="530" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="548.5" fill="#000000" text-anchor="middle">GPIO8</text>
+<rect x="406" y="530" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="548.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="530" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="548.5" fill="#FFFFFF" text-anchor="middle">TOUCH8</text>
+<rect x="186" y="530" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="548.5" fill="#FFFFFF" text-anchor="middle">ADC1_7</text>
+<circle cx="656" cy="583.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="606.0" font-size="11" fill="#FFFFFF" text-anchor="middle">3</text>
+<line x1="620" y1="583.0" x2="656" y2="583.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="570" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="588.5" fill="#000000" text-anchor="middle">GPIO3</text>
+<rect x="406" y="570" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="588.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="570" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="588.5" fill="#FFFFFF" text-anchor="middle">TOUCH3</text>
+<rect x="186" y="570" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="588.5" fill="#FFFFFF" text-anchor="middle">ADC1_2</text>
+<rect x="76" y="570" width="104" height="26" rx="5" fill="#AD1457"/>
+<text x="128.0" y="588.5" fill="#FFFFFF" text-anchor="middle">JTAG_SEL</text>
+<circle cx="176" cy="574" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="623.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="646.0" font-size="11" fill="#FFFFFF" text-anchor="middle">46</text>
+<line x1="620" y1="623.0" x2="656" y2="623.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="610" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="628.5" fill="#000000" text-anchor="middle">GPIO46</text>
+<rect x="406" y="610" width="104" height="26" rx="5" fill="#AD1457"/>
+<text x="458.0" y="628.5" fill="#FFFFFF" text-anchor="middle">LOG</text>
+<circle cx="656" cy="663.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="686.0" font-size="11" fill="#FFFFFF" text-anchor="middle">9</text>
+<line x1="620" y1="663.0" x2="656" y2="663.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="650" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="668.5" fill="#000000" text-anchor="middle">GPIO9</text>
+<rect x="406" y="650" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="668.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="650" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="668.5" fill="#FFFFFF" text-anchor="middle">TOUCH9</text>
+<rect x="186" y="650" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="668.5" fill="#FFFFFF" text-anchor="middle">ADC1_8</text>
+<circle cx="656" cy="703.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="726.0" font-size="11" fill="#FFFFFF" text-anchor="middle">10</text>
+<line x1="620" y1="703.0" x2="656" y2="703.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="690" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="708.5" fill="#000000" text-anchor="middle">GPIO10</text>
+<rect x="406" y="690" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="708.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="690" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="708.5" fill="#FFFFFF" text-anchor="middle">TOUCH10</text>
+<rect x="186" y="690" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="708.5" fill="#FFFFFF" text-anchor="middle">ADC1_9</text>
+<circle cx="656" cy="743.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="766.0" font-size="11" fill="#FFFFFF" text-anchor="middle">11</text>
+<line x1="620" y1="743.0" x2="656" y2="743.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="730" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="748.5" fill="#000000" text-anchor="middle">GPIO11</text>
+<rect x="406" y="730" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="748.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="730" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="748.5" fill="#FFFFFF" text-anchor="middle">TOUCH11</text>
+<rect x="186" y="730" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="748.5" fill="#FFFFFF" text-anchor="middle">ADC2_0</text>
+<circle cx="286" cy="734" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="783.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="806.0" font-size="11" fill="#FFFFFF" text-anchor="middle">12</text>
+<line x1="620" y1="783.0" x2="656" y2="783.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="770" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="788.5" fill="#000000" text-anchor="middle">GPIO12</text>
+<rect x="406" y="770" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="788.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="770" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="788.5" fill="#FFFFFF" text-anchor="middle">TOUCH12</text>
+<rect x="186" y="770" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="788.5" fill="#FFFFFF" text-anchor="middle">ADC2_1</text>
+<circle cx="286" cy="774" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="823.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="846.0" font-size="11" fill="#FFFFFF" text-anchor="middle">13</text>
+<line x1="620" y1="823.0" x2="656" y2="823.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="810" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="828.5" fill="#000000" text-anchor="middle">GPIO13</text>
+<rect x="406" y="810" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="828.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="810" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="828.5" fill="#FFFFFF" text-anchor="middle">TOUCH13</text>
+<rect x="186" y="810" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="828.5" fill="#FFFFFF" text-anchor="middle">ADC2_2</text>
+<circle cx="286" cy="814" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="863.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="886.0" font-size="11" fill="#FFFFFF" text-anchor="middle">14</text>
+<line x1="620" y1="863.0" x2="656" y2="863.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="850" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="568.0" y="868.5" fill="#000000" text-anchor="middle">GPIO14</text>
+<rect x="406" y="850" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="458.0" y="868.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="296" y="850" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="348.0" y="868.5" fill="#FFFFFF" text-anchor="middle">TOUCH14</text>
+<rect x="186" y="850" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="238.0" y="868.5" fill="#FFFFFF" text-anchor="middle">ADC2_3</text>
+<circle cx="286" cy="854" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="656" cy="903.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="926.0" font-size="11" fill="#FFFFFF" text-anchor="middle">5V</text>
+<line x1="620" y1="903.0" x2="656" y2="903.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="890" width="104" height="26" rx="5" fill="#C62828"/>
+<text x="568.0" y="908.5" fill="#FFFFFF" text-anchor="middle">5V0</text>
+<circle cx="656" cy="943.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="656" y="966.0" font-size="11" fill="#FFFFFF" text-anchor="middle">GND</text>
+<line x1="620" y1="943.0" x2="656" y2="943.0" stroke="#555" stroke-width="1.5"/>
+<rect x="516" y="930" width="104" height="26" rx="5" fill="#111111"/>
+<text x="568.0" y="948.5" fill="#FFFFFF" text-anchor="middle">GND</text>
+<circle cx="984" cy="103.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="126.0" font-size="11" fill="#FFFFFF" text-anchor="middle">GND</text>
+<line x1="984" y1="103.0" x2="1020" y2="103.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="90" width="104" height="26" rx="5" fill="#111111"/>
+<text x="1072.0" y="108.5" fill="#FFFFFF" text-anchor="middle">GND</text>
+<circle cx="984" cy="143.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="166.0" font-size="11" fill="#FFFFFF" text-anchor="middle">TX</text>
+<line x1="984" y1="143.0" x2="1020" y2="143.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="130" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="148.5" fill="#000000" text-anchor="middle">GPIO43</text>
+<rect x="1130" y="130" width="104" height="26" rx="5" fill="#263238"/>
+<text x="1182.0" y="148.5" fill="#FFFFFF" text-anchor="middle">U0TXD</text>
+<rect x="1240" y="130" width="104" height="26" rx="5" stroke="#A65F00" stroke-width="1.5" fill="#FF9800"/>
+<text x="1292.0" y="148.5" fill="#000000" text-anchor="middle">CLK_OUT1</text>
+<circle cx="984" cy="183.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="206.0" font-size="11" fill="#FFFFFF" text-anchor="middle">RX</text>
+<line x1="984" y1="183.0" x2="1020" y2="183.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="170" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="188.5" fill="#000000" text-anchor="middle">GPIO44</text>
+<rect x="1130" y="170" width="104" height="26" rx="5" fill="#263238"/>
+<text x="1182.0" y="188.5" fill="#FFFFFF" text-anchor="middle">U0RXD</text>
+<rect x="1240" y="170" width="104" height="26" rx="5" stroke="#A65F00" stroke-width="1.5" fill="#FF9800"/>
+<text x="1292.0" y="188.5" fill="#000000" text-anchor="middle">CLK_OUT2</text>
+<circle cx="984" cy="223.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="246.0" font-size="11" fill="#FFFFFF" text-anchor="middle">1</text>
+<line x1="984" y1="223.0" x2="1020" y2="223.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="210" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="228.5" fill="#000000" text-anchor="middle">GPIO1</text>
+<rect x="1130" y="210" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="1182.0" y="228.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="1240" y="210" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="1292.0" y="228.5" fill="#FFFFFF" text-anchor="middle">TOUCH1</text>
+<circle cx="1340" cy="214" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<rect x="1350" y="210" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="1402.0" y="228.5" fill="#FFFFFF" text-anchor="middle">ADC1_0</text>
+<circle cx="1450" cy="214" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="984" cy="263.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="286.0" font-size="11" fill="#FFFFFF" text-anchor="middle">2</text>
+<line x1="984" y1="263.0" x2="1020" y2="263.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="250" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="268.5" fill="#000000" text-anchor="middle">GPIO2</text>
+<rect x="1130" y="250" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="1182.0" y="268.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="1240" y="250" width="104" height="26" rx="5" fill="#4A148C"/>
+<text x="1292.0" y="268.5" fill="#FFFFFF" text-anchor="middle">TOUCH2</text>
+<circle cx="1340" cy="254" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<rect x="1350" y="250" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="1402.0" y="268.5" fill="#FFFFFF" text-anchor="middle">ADC1_1</text>
+<circle cx="1450" cy="254" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="984" cy="303.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="326.0" font-size="11" fill="#FFFFFF" text-anchor="middle">42</text>
+<line x1="984" y1="303.0" x2="1020" y2="303.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="290" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="308.5" fill="#000000" text-anchor="middle">GPIO42</text>
+<rect x="1130" y="290" width="104" height="26" rx="5" stroke="#616161" stroke-width="1.5" fill="#E0E0E0"/>
+<text x="1182.0" y="308.5" fill="#000000" text-anchor="middle">MTMS</text>
+<circle cx="984" cy="343.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="366.0" font-size="11" fill="#FFFFFF" text-anchor="middle">41</text>
+<line x1="984" y1="343.0" x2="1020" y2="343.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="330" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="348.5" fill="#000000" text-anchor="middle">GPIO41</text>
+<rect x="1130" y="330" width="104" height="26" rx="5" stroke="#616161" stroke-width="1.5" fill="#E0E0E0"/>
+<text x="1182.0" y="348.5" fill="#000000" text-anchor="middle">MTDI</text>
+<rect x="1240" y="330" width="104" height="26" rx="5" stroke="#A65F00" stroke-width="1.5" fill="#FF9800"/>
+<text x="1292.0" y="348.5" fill="#000000" text-anchor="middle">CLK_OUT1</text>
+<circle cx="984" cy="383.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="406.0" font-size="11" fill="#FFFFFF" text-anchor="middle">40</text>
+<line x1="984" y1="383.0" x2="1020" y2="383.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="370" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="388.5" fill="#000000" text-anchor="middle">GPIO40</text>
+<rect x="1130" y="370" width="104" height="26" rx="5" stroke="#616161" stroke-width="1.5" fill="#E0E0E0"/>
+<text x="1182.0" y="388.5" fill="#000000" text-anchor="middle">MTDO</text>
+<rect x="1240" y="370" width="104" height="26" rx="5" stroke="#A65F00" stroke-width="1.5" fill="#FF9800"/>
+<text x="1292.0" y="388.5" fill="#000000" text-anchor="middle">CLK_OUT2</text>
+<circle cx="984" cy="423.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="446.0" font-size="11" fill="#FFFFFF" text-anchor="middle">39</text>
+<line x1="984" y1="423.0" x2="1020" y2="423.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="410" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="428.5" fill="#000000" text-anchor="middle">GPIO39</text>
+<rect x="1130" y="410" width="104" height="26" rx="5" stroke="#616161" stroke-width="1.5" fill="#E0E0E0"/>
+<text x="1182.0" y="428.5" fill="#000000" text-anchor="middle">MTCK</text>
+<rect x="1240" y="410" width="104" height="26" rx="5" stroke="#A65F00" stroke-width="1.5" fill="#FF9800"/>
+<text x="1292.0" y="428.5" fill="#000000" text-anchor="middle">CLK_OUT3</text>
+<rect x="1350" y="410" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1402.0" y="428.5" fill="#000000" text-anchor="middle">SUBSPICS1</text>
+<circle cx="984" cy="463.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="486.0" font-size="11" fill="#FFFFFF" text-anchor="middle">38</text>
+<line x1="984" y1="463.0" x2="1020" y2="463.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="450" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="468.5" fill="#000000" text-anchor="middle">GPIO38</text>
+<rect x="1130" y="450" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1182.0" y="468.5" fill="#000000" text-anchor="middle">FSPIWP</text>
+<rect x="1240" y="450" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1292.0" y="468.5" fill="#000000" text-anchor="middle">SUBSPIWP</text>
+<circle cx="984" cy="503.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="526.0" font-size="11" fill="#FFFFFF" text-anchor="middle">37</text>
+<line x1="984" y1="503.0" x2="1020" y2="503.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="490" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="508.5" fill="#000000" text-anchor="middle">GPIO37</text>
+<rect x="1130" y="490" width="104" height="26" rx="5" stroke="#424242" stroke-width="1.5" fill="#9E9E9E"/>
+<text x="1182.0" y="508.5" fill="#000000" text-anchor="middle">PSRAM</text>
+<circle cx="1230" cy="494" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<rect x="1240" y="490" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1292.0" y="508.5" fill="#000000" text-anchor="middle">SPIDQS</text>
+<rect x="1350" y="490" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1402.0" y="508.5" fill="#000000" text-anchor="middle">FSPIQ</text>
+<rect x="1460" y="490" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1512.0" y="508.5" fill="#000000" text-anchor="middle">SUBSPIQ</text>
+<circle cx="984" cy="543.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="566.0" font-size="11" fill="#FFFFFF" text-anchor="middle">36</text>
+<line x1="984" y1="543.0" x2="1020" y2="543.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="530" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="548.5" fill="#000000" text-anchor="middle">GPIO36</text>
+<rect x="1130" y="530" width="104" height="26" rx="5" stroke="#424242" stroke-width="1.5" fill="#9E9E9E"/>
+<text x="1182.0" y="548.5" fill="#000000" text-anchor="middle">PSRAM</text>
+<circle cx="1230" cy="534" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<rect x="1240" y="530" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1292.0" y="548.5" fill="#000000" text-anchor="middle">SPIIO7</text>
+<rect x="1350" y="530" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1402.0" y="548.5" fill="#000000" text-anchor="middle">FSPICLK</text>
+<rect x="1460" y="530" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1512.0" y="548.5" fill="#000000" text-anchor="middle">SUBSPICLK</text>
+<circle cx="984" cy="583.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="606.0" font-size="11" fill="#FFFFFF" text-anchor="middle">35</text>
+<line x1="984" y1="583.0" x2="1020" y2="583.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="570" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="588.5" fill="#000000" text-anchor="middle">GPIO35</text>
+<rect x="1130" y="570" width="104" height="26" rx="5" stroke="#424242" stroke-width="1.5" fill="#9E9E9E"/>
+<text x="1182.0" y="588.5" fill="#000000" text-anchor="middle">PSRAM</text>
+<circle cx="1230" cy="574" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<rect x="1240" y="570" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1292.0" y="588.5" fill="#000000" text-anchor="middle">SPIIO6</text>
+<rect x="1350" y="570" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1402.0" y="588.5" fill="#000000" text-anchor="middle">FSPID</text>
+<rect x="1460" y="570" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1512.0" y="588.5" fill="#000000" text-anchor="middle">SUBSPID</text>
+<circle cx="984" cy="623.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="646.0" font-size="11" fill="#FFFFFF" text-anchor="middle">0</text>
+<line x1="984" y1="623.0" x2="1020" y2="623.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="610" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="628.5" fill="#000000" text-anchor="middle">GPIO0</text>
+<rect x="1130" y="610" width="104" height="26" rx="5" fill="#AD1457"/>
+<text x="1182.0" y="628.5" fill="#FFFFFF" text-anchor="middle">BOOT</text>
+<circle cx="984" cy="663.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="686.0" font-size="11" fill="#FFFFFF" text-anchor="middle">45</text>
+<line x1="984" y1="663.0" x2="1020" y2="663.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="650" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="668.5" fill="#000000" text-anchor="middle">GPIO45</text>
+<rect x="1130" y="650" width="104" height="26" rx="5" fill="#AD1457"/>
+<text x="1182.0" y="668.5" fill="#FFFFFF" text-anchor="middle">VDD_SPI</text>
+<circle cx="1230" cy="654" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="984" cy="703.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="726.0" font-size="11" fill="#FFFFFF" text-anchor="middle">48</text>
+<line x1="984" y1="703.0" x2="1020" y2="703.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="690" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="708.5" fill="#000000" text-anchor="middle">GPIO48</text>
+<rect x="1130" y="690" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1182.0" y="708.5" fill="#000000" text-anchor="middle">SPICLK_N</text>
+<rect x="1240" y="690" width="104" height="26" rx="5" stroke="#00702E" stroke-width="1.5" fill="#00C853"/>
+<text x="1292.0" y="708.5" fill="#000000" text-anchor="middle">RGB_LED</text>
+<circle cx="1340" cy="694" r="5" fill="#FFFFFF" stroke="#000" stroke-width="1.5"/>
+<circle cx="984" cy="743.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="766.0" font-size="11" fill="#FFFFFF" text-anchor="middle">47</text>
+<line x1="984" y1="743.0" x2="1020" y2="743.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="730" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="748.5" fill="#000000" text-anchor="middle">GPIO47</text>
+<rect x="1130" y="730" width="104" height="26" rx="5" stroke="#00838F" stroke-width="1.5" fill="#B2EBF2"/>
+<text x="1182.0" y="748.5" fill="#000000" text-anchor="middle">SPICLK_P</text>
+<circle cx="984" cy="783.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="806.0" font-size="11" fill="#FFFFFF" text-anchor="middle">21</text>
+<line x1="984" y1="783.0" x2="1020" y2="783.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="770" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="788.5" fill="#000000" text-anchor="middle">GPIO21</text>
+<rect x="1130" y="770" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="1182.0" y="788.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<circle cx="984" cy="823.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="846.0" font-size="11" fill="#FFFFFF" text-anchor="middle">20</text>
+<line x1="984" y1="823.0" x2="1020" y2="823.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="810" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="828.5" fill="#000000" text-anchor="middle">GPIO20</text>
+<rect x="1130" y="810" width="104" height="26" rx="5" stroke="#000000" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="1182.0" y="828.5" fill="#000000" text-anchor="middle">USB_D+</text>
+<rect x="1240" y="810" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="1292.0" y="828.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="1350" y="810" width="104" height="26" rx="5" fill="#263238"/>
+<text x="1402.0" y="828.5" fill="#FFFFFF" text-anchor="middle">U1CTS</text>
+<rect x="1460" y="810" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="1512.0" y="828.5" fill="#FFFFFF" text-anchor="middle">ADC2_9</text>
+<circle cx="984" cy="863.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="886.0" font-size="11" fill="#FFFFFF" text-anchor="middle">19</text>
+<line x1="984" y1="863.0" x2="1020" y2="863.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="850" width="104" height="26" rx="5" stroke="#8A6D00" stroke-width="1.5" fill="#FFD43B"/>
+<text x="1072.0" y="868.5" fill="#000000" text-anchor="middle">GPIO19</text>
+<rect x="1130" y="850" width="104" height="26" rx="5" stroke="#000000" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="1182.0" y="868.5" fill="#000000" text-anchor="middle">USB_D−</text>
+<rect x="1240" y="850" width="104" height="26" rx="5" fill="#1B5E20"/>
+<text x="1292.0" y="868.5" fill="#FFFFFF" text-anchor="middle">RTC</text>
+<rect x="1350" y="850" width="104" height="26" rx="5" fill="#263238"/>
+<text x="1402.0" y="868.5" fill="#FFFFFF" text-anchor="middle">U1RTS</text>
+<rect x="1460" y="850" width="104" height="26" rx="5" fill="#0D47A1"/>
+<text x="1512.0" y="868.5" fill="#FFFFFF" text-anchor="middle">ADC2_8</text>
+<circle cx="984" cy="903.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="926.0" font-size="11" fill="#FFFFFF" text-anchor="middle">GND</text>
+<line x1="984" y1="903.0" x2="1020" y2="903.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="890" width="104" height="26" rx="5" fill="#111111"/>
+<text x="1072.0" y="908.5" fill="#FFFFFF" text-anchor="middle">GND</text>
+<circle cx="984" cy="943.0" r="7" fill="#D4A017" stroke="#FFF" stroke-width="2"/>
+<text x="984" y="966.0" font-size="11" fill="#FFFFFF" text-anchor="middle">GND</text>
+<line x1="984" y1="943.0" x2="1020" y2="943.0" stroke="#555" stroke-width="1.5"/>
+<rect x="1020" y="930" width="104" height="26" rx="5" fill="#111111"/>
+<text x="1072.0" y="948.5" fill="#FFFFFF" text-anchor="middle">GND</text>
+<rect x="20" y="1055" width="22" height="22" rx="4" fill="#C62828"/>
+<text x="48" y="1072" font-size="14" fill="#000">Power</text>
+<rect x="103.0" y="1055" width="22" height="22" rx="4" fill="#111111"/>
+<text x="131.0" y="1072" font-size="14" fill="#000">GND</text>
+<rect x="168.8" y="1055" width="22" height="22" rx="4" fill="#FFD43B" stroke="#8A6D00" stroke-width="1.5"/>
+<text x="196.8" y="1072" font-size="14" fill="#000">GPIO</text>
+<rect x="243.20000000000002" y="1055" width="22" height="22" rx="4" fill="#1B5E20"/>
+<text x="271.20000000000005" y="1072" font-size="14" fill="#000">RTC</text>
+<rect x="309.0" y="1055" width="22" height="22" rx="4" fill="#4A148C"/>
+<text x="337.0" y="1072" font-size="14" fill="#000">Touch</text>
+<rect x="392.0" y="1055" width="22" height="22" rx="4" fill="#0D47A1"/>
+<text x="420.0" y="1072" font-size="14" fill="#000">ADC</text>
+<rect x="457.8" y="1055" width="22" height="22" rx="4" fill="#263238"/>
+<text x="485.8" y="1072" font-size="14" fill="#000">UART</text>
+<rect x="532.2" y="1055" width="22" height="22" rx="4" fill="#FF9800" stroke="#A65F00" stroke-width="1.5"/>
+<text x="560.2" y="1072" font-size="14" fill="#000">Clock out</text>
+<rect x="649.6" y="1055" width="22" height="22" rx="4" fill="#AD1457"/>
+<text x="677.6" y="1072" font-size="14" fill="#000">Strapping/Reset</text>
+<rect x="818.6" y="1055" width="22" height="22" rx="4" fill="#E0E0E0" stroke="#616161" stroke-width="1.5"/>
+<text x="846.6" y="1072" font-size="14" fill="#000">JTAG</text>
+<rect x="893.0" y="1055" width="22" height="22" rx="4" fill="#B2EBF2" stroke="#00838F" stroke-width="1.5"/>
+<text x="921.0" y="1072" font-size="14" fill="#000">SPI</text>
+<rect x="958.8" y="1055" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="986.8" y="1072" font-size="14" fill="#000">USB</text>
+<rect x="1024.6" y="1055" width="22" height="22" rx="4" fill="#00C853" stroke="#00702E" stroke-width="1.5"/>
+<text x="1052.6" y="1072" font-size="14" fill="#000">LED</text>
+<rect x="1090.3999999999999" y="1055" width="22" height="22" rx="4" fill="#9E9E9E" stroke="#424242" stroke-width="1.5"/>
+<text x="1118.3999999999999" y="1072" font-size="14" fill="#000">In use: octal PSRAM</text>
+</svg>
