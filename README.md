@@ -1,23 +1,28 @@
 # ESP32-S3 N16R8 dev board: corrected pinout
 
-Some online sources have incorrectly identified pins for the Lonely Binary ESP32-S3 N16R8 16 megabyte (MB) Gold
-Edition development board. This board has an ESP32-S3-WROOM-1U module with 16 MB of flash,
-8 MB of octal pseudo-static random-access memory (PSRAM) and a `U.FL` antenna
+Some online sources have incorrectly identified pins for the Lonely Binary
+ESP32-S3 N16R8 16 megabyte (MB) Gold Edition development board. This board
+has an ESP32-S3-WROOM-1U module with 16 MB of flash, 8 MB of octal pseudo-static random-access memory (PSRAM) and a `U.FL` antenna
 connector, two pin headers, and two Universal Serial Bus (USB) Type-C ports,
 one through a universal asynchronous receiver-transmitter (UART) bridge and
 one to the chip's native USB.
 
-The vendor's diagram describes a 42-pin layout; the headers drawn here have
-22 positions per side, 44 in all. That diagram labels the
-analog-to-digital converter (ADC), real-time clock (RTC) and general-purpose
-input/output (GPIO) functions of each pin. Some of those labels are wrong.
-This repository redraws the diagram from a pin table, corrects the labels, and
-lists every correction below so each one can be checked against Espressif's
-documentation.
+An older pinout diagram circulating for this board describes a 42-pin layout
+and labels the analog-to-digital converter (ADC), real-time clock (RTC) and
+general-purpose input/output (GPIO) functions of each pin. Some of those
+labels are wrong, and the count is too: the board has two 22-pin headers, 44
+holes in all. This repository redraws the diagram from a pin table, corrects
+the labels, and lists every correction below so each one can be checked
+against Espressif's documentation.
 
-Lonely Binary's current version, sampled on 12/18/2026, shows less of a descriptor
-for each pin and is not as usable as this diagram.
-https://learn.lonelybinary.com/3d/esp32-s3
+Lonely Binary's current version, sampled on 12/18/2026, shows less of a
+descriptor for each pin and is not as usable as this diagram:
+[learn.lonelybinary.com/3d/esp32-s3](https://learn.lonelybinary.com/3d/esp32-s3).
+Its pin table, at
+[learn.lonelybinary.com/pinouts/esp32-s3](https://learn.lonelybinary.com/pinouts/esp32-s3),
+agrees with the hole count and with the PSRAM, RGB LED, GPIO45 and GPIO3
+corrections below. It does not give ADC channel numbers or the UART0
+flow-control pins, so those corrections rest on Espressif's datasheet alone.
 
 This is an independent project, not affiliated with or endorsed by the board's
 vendor or by Espressif. The vendor is named only to identify the board; the
@@ -25,7 +30,7 @@ vendor's own image is not reproduced here.
 
 ![Corrected pinout](pinout.svg)
 
-A small white circle on a label marks a value that differs from the vendor's
+A small white circle on a label marks a value that differs from the older
 diagram.
 
 ## Files
